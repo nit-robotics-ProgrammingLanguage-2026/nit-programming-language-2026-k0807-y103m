@@ -9,6 +9,7 @@ void to_polar(double x, double y, double *r, double *theta) {
     *r = sqrt(x * x + y * y);
     *theta = atan2(y, x) * 180.0 / M_PI;
 }
+
 int main(void) {
     double x, y;
     double r, theta;
